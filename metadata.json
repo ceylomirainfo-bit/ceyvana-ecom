@@ -1,0 +1,6 @@
+{
+  "name": "Ceyvana Premium",
+  "description": "Premium Ceylon Spices Product Catalogue, Orders, and Invoices Management App",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
